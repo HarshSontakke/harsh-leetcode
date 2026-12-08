@@ -41,6 +41,7 @@
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
+| [2256-minimum-average-difference](https://github.com/HarshSontakke/harsh-leetcode/tree/master/2256-minimum-average-difference) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/HarshSontakke/harsh-leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Hash Table
 |  |
@@ -163,6 +164,7 @@
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [2256-minimum-average-difference](https://github.com/HarshSontakke/harsh-leetcode/tree/master/2256-minimum-average-difference) |
 ## Dynamic Programming
 |  |
 | ------- |
