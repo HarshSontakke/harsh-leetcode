@@ -38,6 +38,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1051-height-checker) |
 | [1089-duplicate-zeros](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1089-duplicate-zeros) |
+| [1202-smallest-string-with-swaps](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -56,6 +57,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [1202-smallest-string-with-swaps](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Linked List
 |  |
@@ -96,6 +98,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [1202-smallest-string-with-swaps](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1202-smallest-string-with-swaps) |
 ## Sliding Window
 |  |
 | ------- |
@@ -134,6 +137,7 @@
 | [0905-sort-array-by-parity](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1051-height-checker) |
+| [1202-smallest-string-with-swaps](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Greedy
 |  |
@@ -184,6 +188,7 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [1202-smallest-string-with-swaps](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1202-smallest-string-with-swaps) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -218,4 +223,12 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0268-missing-number) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1202-smallest-string-with-swaps) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
