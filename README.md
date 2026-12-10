@@ -43,6 +43,7 @@
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2256-minimum-average-difference](https://github.com/HarshSontakke/harsh-leetcode/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/HarshSontakke/harsh-leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/HarshSontakke/harsh-leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Hash Table
 |  |
@@ -59,6 +60,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1202-smallest-string-with-swaps](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
+| [2295-replace-elements-in-an-array](https://github.com/HarshSontakke/harsh-leetcode/tree/master/2295-replace-elements-in-an-array) |
 ## Linked List
 |  |
 | ------- |
@@ -233,4 +235,8 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1202-smallest-string-with-swaps) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/HarshSontakke/harsh-leetcode/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
