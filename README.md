@@ -101,6 +101,7 @@
 | [0344-reverse-string](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [1202-smallest-string-with-swaps](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [1844-replace-all-digits-with-characters](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/HarshSontakke/harsh-leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
