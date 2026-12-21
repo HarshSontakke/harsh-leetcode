@@ -55,6 +55,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0160-intersection-of-two-linked-lists](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -101,6 +102,7 @@
 | [0022-generate-parentheses](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0151-reverse-words-in-a-string) |
+| [0242-valid-anagram](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [1202-smallest-string-with-swaps](https://github.com/HarshSontakke/harsh-leetcode/tree/master/1202-smallest-string-with-swaps) |
@@ -139,6 +141,7 @@
 | [0088-merge-sorted-array](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/HarshSontakke/harsh-leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
